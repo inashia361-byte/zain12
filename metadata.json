@@ -1,0 +1,6 @@
+{
+  "name": "FF TOPUP PK — Free Fire Diamonds Store",
+  "description": "Mobile-first Free Fire Diamonds, Memberships & Level Up Pass top-up store for Pakistani gamers with EasyPaisa, JazzCash, live order tracking, and full Admin Management System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
