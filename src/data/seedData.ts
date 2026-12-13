@@ -221,7 +221,7 @@ export const DEFAULT_SETTINGS: StoreSettings = {
     'EasyPaisa & JazzCash 100% Active 24/7  •  10% Bonus Diamonds on 100+ Packs  •  Average Delivery Time: Under 2 Minutes  •  Pakistan UID Instant Top-Up',
   heroHeadline: 'Instant Free Fire Diamonds via EasyPaisa & JazzCash',
   heroPromoText: 'Up to +10% bonus diamonds credited directly to your Player UID in under 30 seconds.',
-  whatsappSupportNumber: '923001234567',
+  whatsappSupportNumber: '03355232630',
   adminPin: '1234',
 };
 

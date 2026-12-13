@@ -15,12 +15,21 @@ export function loadStoreState(): StoreState {
       return seed;
     }
     const parsed = JSON.parse(raw) as Partial<StoreState>;
+    const mergedSettings = parsed.settings
+      ? { ...seed.settings, ...parsed.settings }
+      : seed.settings;
+    if (
+      mergedSettings.whatsappSupportNumber === '923001234567' ||
+      mergedSettings.whatsappSupportNumber === '03001234567'
+    ) {
+      mergedSettings.whatsappSupportNumber = seed.settings.whatsappSupportNumber;
+    }
     return {
       packages: Array.isArray(parsed.packages) && parsed.packages.length > 0 ? parsed.packages : seed.packages,
       gateways: Array.isArray(parsed.gateways) && parsed.gateways.length > 0 ? parsed.gateways : seed.gateways,
       orders: Array.isArray(parsed.orders) ? parsed.orders : seed.orders,
       slides: Array.isArray(parsed.slides) && parsed.slides.length > 0 ? parsed.slides : seed.slides,
-      settings: parsed.settings ? { ...seed.settings, ...parsed.settings } : seed.settings,
+      settings: mergedSettings,
     };
   } catch {
     return seed;
