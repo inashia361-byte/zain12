@@ -1,5 +1,6 @@
 import { Lock, MessageCircle, ShieldCheck } from 'lucide-react';
 import { normalizePakistanWhatsApp } from '../utils/storeLogic';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface FooterProps {
   brandName: string;
@@ -37,7 +38,9 @@ export function Footer({
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-4 text-xs">
+        <div className="flex flex-wrap items-center gap-3 text-xs">
+          <PWAInstallButton variant="footer" />
+
           <button
             type="button"
             onClick={onOpenTracker}

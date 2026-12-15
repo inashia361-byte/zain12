@@ -6,6 +6,7 @@ import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { HeroSlider } from './components/HeroSlider';
 import { MaintenanceOverlay } from './components/MaintenanceOverlay';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { OrderTrackerModal } from './components/OrderTrackerModal';
 import { ReceiptModal } from './components/ReceiptModal';
 import { Step1PlayerInfo } from './components/Step1PlayerInfo';
@@ -500,6 +501,7 @@ export default function App() {
           onClose={() => setShowAdminPinModal(false)}
         />
       )}
+      <OfflineIndicator />
     </div>
   );
 }

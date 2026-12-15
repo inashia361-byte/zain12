@@ -1,5 +1,6 @@
 import { MessageCircle, Search, Zap } from 'lucide-react';
 import { normalizePakistanWhatsApp } from '../utils/storeLogic';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface HeaderProps {
   brandName: string;
@@ -61,6 +62,8 @@ export function Header({
         </div>
 
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <PWAInstallButton variant="header" />
+
           <button
             type="button"
             onClick={onOpenTracker}
